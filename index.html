@@ -1,0 +1,37 @@
+<style>
+    * {
+        background-color:black;
+        color: white;
+    }
+    .mid {
+        text-align: center;
+    }
+    input {
+        border: 3px solid white;
+        border-radius: 10px;
+    }
+    iframe {
+        width: 100%;
+        height: 95%;
+        border: none;
+    }
+    button {
+        border: 3px solid white;
+        border-radius: 10px
+    }
+</style>
+
+<div class="mid">
+    <input id="url" placeholder="Enter URL">
+    <button onclick="go()">Go</button>
+    <br>
+    <iframe id="v" src="https://www.google.com/?igu=1"></iframe>
+</div>
+
+<script>
+    function go() {
+        var url = document.getElementById("url").value;
+        document.getElementById("v").setAttribute("src","https://"+url);
+        document.getElementById("url").value = "";
+    }
+</script>
